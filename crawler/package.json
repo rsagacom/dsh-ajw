@@ -2,6 +2,7 @@
   "name": "dsh-ajw-crawler",
   "version": "1.0.0",
   "private": true,
+  "license": "SEE LICENSE IN ../LICENSE",
   "type": "module",
   "description": "dsh 安家网 (dsh.ajw.cn) 每日 GitHub 聚合抓取器：聚合 DeepSeek Harness / dsh 插件相关开源项目",
   "scripts": {

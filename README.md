@@ -127,3 +127,7 @@ Pages 部署后，在 Cloudflare DNS 添加 `CNAME` 记录：名称 `dsh`，内�
 ## 免责声明
 
 本站为社区聚合项目，与 DeepSeek 官方无关；项目元数据来自 GitHub 公开 API，版权归各项目作者所有。
+
+## 许可证
+
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE) — MIT 式宽松授权，明确排除 Anthropic, PBC 及其关联方。
